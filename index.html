@@ -3,20 +3,82 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Равици · Ravitsi</title>
-<style>body{font:17px/1.6 system-ui,sans-serif;max-width:640px;margin:0 auto;padding:32px 20px;color:#1b2046;background:#fff}h1{font-size:28px;line-height:1.25}h2{font-size:19px;margin:32px 0 4px}p{margin:0 0 10px}a{color:#2f3a9e}</style>
+<title>Равици: грузинский язык с нуля до B2</title>
+<meta name="description" content="Приложение для изучения грузинского: 600 коротких уроков от первой буквы до B2, живые диалоги, тренировки и справочник. Работает без интернета и без рекламы.">
+<link rel="canonical" href="https://evgen44egorov.github.io/ravitsi/">
+<link rel="alternate" hreflang="ru" href="https://evgen44egorov.github.io/ravitsi/"><link rel="alternate" hreflang="en" href="https://evgen44egorov.github.io/ravitsi/en.html">
+<link rel="icon" href="img/icon.png">
+<meta name="theme-color" content="#1c4286">
+<meta property="og:title" content="Равици: грузинский язык с нуля до B2"><meta property="og:description" content="Приложение для изучения грузинского: 600 коротких уроков от первой буквы до B2, живые диалоги, тренировки и справочник. Работает без интернета и без рекламы."><meta property="og:image" content="https://evgen44egorov.github.io/ravitsi/img/icon.png"><meta property="og:url" content="https://evgen44egorov.github.io/ravitsi/"><meta property="og:type" content="website">
+<style>
+@font-face{font-family:Inter;src:url(fonts/inter-400.woff2)format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/inter-600.woff2)format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/inter-800.woff2)format("woff2");font-weight:800;font-display:swap}
+:root{color-scheme:light;--ivory:#ebd3a2;--ochre:#e2b540;--blue:#1c4286;--ink:#132c59;--night:#0e2143;--page:#f8f0e0;--card:#fefbf5}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:16px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--ink);font:17px/1.55 Inter,"Noto Sans Georgian",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}a{color:inherit}h1,h2,h3,p{margin:0}
+h1{font-size:clamp(36px,6.2vw,64px);line-height:1.05;font-weight:800;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(29px,4.2vw,44px);line-height:1.1;font-weight:800;letter-spacing:-.015em;text-wrap:balance}h3{font-size:21px;line-height:1.25;font-weight:800}
+.band{padding:clamp(48px,7vw,96px) max(5vw,20px)}.in{max-width:1120px;margin:0 auto}
+.top{display:flex;align-items:center;gap:26px;padding:16px 0}.top b{font-size:21px;font-weight:800;display:flex;align-items:center;gap:11px;margin-right:auto}.top b img{width:42px;border-radius:10px}
+.top a{text-decoration:none;font-weight:600;font-size:16px;padding:11px 0}.top a:hover{text-decoration:underline}.top .lang{border:2px solid var(--ochre);border-radius:999px;padding:8px 16px}
+.hero{background:var(--blue);color:#fff;padding:0 max(5vw,20px);position:relative;overflow:hidden}
+.road{position:absolute;overflow:visible;left:-6%;bottom:0;width:128%;height:84%;pointer-events:none}
+.hero .g{display:grid;grid-template-columns:1.08fr .92fr;gap:40px;align-items:center;position:relative;min-height:640px}
+.lead{font-size:clamp(18px,1.9vw,21px);margin-top:22px;max-width:33em}
+.go{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:32px}
+.btn{background:var(--ochre);color:var(--ink);font-weight:800;text-decoration:none;padding:15px 26px;border-radius:18px;box-shadow:0 5px 0 #a97f1c;display:inline-block}.btn:active{transform:translateY(3px);box-shadow:0 2px 0 #a97f1c}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--ochre);outline-offset:3px}
+.phone{background:var(--night);border-radius:48px;padding:11px;box-shadow:0 24px 50px rgba(8,20,40,.35);width:min(100%,312px);margin:0 auto;position:relative}
+.phone div{border-radius:38px;overflow:hidden;background:var(--page);padding-top:22px}.phone.n div{background:#081428}.phone.f div{padding-top:0}
+.stage{position:relative;align-self:end;padding-top:44px}.stage .phone{border-radius:48px 48px 0 0;padding-bottom:0}.stage .phone div{border-radius:38px 38px 0 0;aspect-ratio:290/545}
+.st{position:absolute;filter:drop-shadow(0 7px 9px rgba(8,20,40,.28))}
+.two{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(32px,6vw,80px);align-items:center}
+.sub{font-size:19px;margin-top:16px;max-width:36em}
+.talk{background:var(--card);border-radius:26px;padding:24px;margin-top:28px;box-shadow:0 10px 26px rgba(60,44,12,.12)}.talk small{font-size:15px;font-weight:600;color:#4b586d}
+.line{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px;align-items:center;font-size:clamp(23px,3.4vw,31px);font-weight:700}
+.line button{font:inherit;color:inherit;background:#f0deba;border:0;border-radius:13px;padding:8px 13px;min-height:48px;cursor:pointer;box-shadow:0 3px 0 #d9c393}.line button[aria-pressed=true]{background:var(--ochre);box-shadow:0 3px 0 #a97f1c}
+.card{border-top:2px solid #eadcbe;margin-top:18px;padding-top:16px;min-height:104px}.card strong{font-size:23px;font-weight:800;display:block}.card span{color:#4b586d}.card p{margin-top:4px}
+.crop{aspect-ratio:290/430}.note{margin-top:22px;max-width:34em}
+.night{background:var(--night);color:#f9f3e5}
+.lv{display:grid;gap:12px;margin-top:36px}.lv div{display:grid;grid-template-columns:minmax(0,1fr);background:var(--blue);border-radius:20px;padding:17px 22px}.lv p{display:flex;flex-wrap:wrap;align-items:center;gap:4px 18px}.lv img{width:76px;height:58px;object-fit:contain;margin:-6px 0}.lv b{font-size:29px;font-weight:800;color:var(--ochre);min-width:2.4em}.lv em{font-style:normal;font-weight:600}.lv i{font-style:normal;flex:1 1 15em}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,48px);margin-top:44px}.three h3{margin-top:26px}.three p{margin-top:7px}
+.gold{background:var(--ochre)}.gold .three{margin-top:26px}.gold h3{margin-top:0;font-size:25px}
+details[open] summary{color:var(--blue)}details{border-top:2px solid #e2d0a8;padding:4px 0}details:last-of-type{border-bottom:2px solid #e2d0a8}summary{cursor:pointer;font-weight:600;font-size:18px;padding:14px 0;min-height:48px}details p{padding:0 0 18px;max-width:42em}
+.mail{font-weight:800;font-size:clamp(17px,2.2vw,22px);overflow-wrap:anywhere;display:inline-block;margin-top:16px}
+footer{background:var(--night);color:#f9f3e5;padding:34px max(5vw,20px)}footer .in{display:flex;flex-wrap:wrap;gap:10px 30px;font-size:16px}footer p{margin-right:auto}footer a{padding:6px 0}
+@media(max-width:600px){.lv img{margin-left:auto}.lv i{flex-basis:100%;order:3}.lv em{order:4}}
+@media(max-width:860px){.road{left:-24%;width:150%;height:92%}.top a:not(.lang){display:none}.hero .g,.two{grid-template-columns:minmax(0,1fr)}.hero .g{gap:8px;padding-top:26px}.stage{padding-top:52px;max-width:360px;margin:0 auto;width:100%}.stage .phone{width:min(74%,280px)}.stage .phone div{aspect-ratio:290/410}.three{grid-template-columns:minmax(0,1fr);gap:46px}.gold .three{gap:22px}.shots .phone{width:min(78%,290px)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
-<h1>Равици · Ravitsi</h1>
-<p>Приложение для изучения грузинского языка: уроки с нуля до B2, тренировки и справочник.</p>
-<h2>Поддержка</h2>
-<p>Что-то не работает или есть вопрос? Напиши: <a href="mailto:korotchenkoevgeni@gmail.com">korotchenkoevgeni@gmail.com</a>. Укажи модель телефона и на каком экране это случилось.</p>
-<p><a href="privacy-ru.html">Политика конфиденциальности</a></p>
-<div lang="en">
-<h2>Support</h2>
-<p>Ravitsi is an app for learning Georgian: lessons from zero to B2, practice and a reference section.</p>
-<p>Something is not working, or you have a question? Write to <a href="mailto:korotchenkoevgeni@gmail.com">korotchenkoevgeni@gmail.com</a>. Please tell us your phone model and the screen where it happened.</p>
-<p><a href="privacy-en.html">Privacy Policy</a></p>
-</div>
+<!-- Written by tools/site.cjs of the app's repository. -->
+<header class="hero">
+<div class="in" style="position:relative">
+<nav class="top"><b><img src="img/icon.png" alt="" width="42" height="42">Равици</b><a href="#words">Диалоги</a><a href="#course">Курс</a><a href="#practice">Тренировка</a><a href="#support">Поддержка</a><a class="lang" href="en.html" lang="en">English</a></nav>
+<div class="g">
+<div><h1>Грузинский язык с первой буквы до B2</h1><p class="lead">Шестьсот коротких уроков, в которых говорят так, как говорят в Тбилиси: с соседкой, таксистом, официантом и роднёй невесты.</p><div class="go"><a class="btn" href="mailto:korotchenkoevgeni@gmail.com">Написать нам</a><strong>Готовим к выпуску для iPhone и Android</strong></div></div>
+<div class="stage"><svg class="road" viewBox="0 0 640 480" preserveAspectRatio="none" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M-1400 500C-900 440-500 520-40 474C110 456 150 500 260 420S250 250 400 236S590 190 560 96S640-20 780-26S1100-10 1900-30" stroke="#ebd3a2" stroke-width="66"/><path d="M-1400 500C-900 440-500 520-40 474C110 456 150 500 260 420S250 250 400 236S590 190 560 96S640-20 780-26S1100-10 1900-30" stroke="#fefbf5" stroke-width="54"/><path d="M-1400 500C-900 440-500 520-40 474C110 456 150 500 260 420S250 250 400 236S590 190 560 96S640-20 780-26S1100-10 1900-30" stroke="#e2b540" stroke-width="6" stroke-dasharray="17 21"/></svg><img class="st" src="img/balcony.webp" alt="" width="420" height="330" style="left:-5%;top:15%;width:38%;transform:rotate(-5deg)"><div class="phone"><div><img src="img/course-ru.webp" alt="Карта курса в приложении" width="640" height="1385"></div></div><img class="st" src="img/khinkali.webp" alt="" width="420" height="330" style="right:-3%;top:47%;width:37%;transform:rotate(4deg);z-index:1"><img class="st" src="img/khachapuri.webp" alt="" width="420" height="330" style="left:-6%;bottom:7%;width:39%;transform:rotate(-4deg);z-index:1"></div>
+</div></div></header>
+<main>
+<section class="band" id="words"><div class="in two">
+<div><h2>Нажми на любое слово</h2><p class="sub">Так работает каждое грузинское слово в приложении: сразу видно, как оно читается, что значит и из чего собрано. Попробуй здесь.</p>
+<div class="talk"><small>Дато пишет вечером</small><div class="line" lang="ka"><button type="button" aria-pressed="false">ხვალ</button><button type="button" aria-pressed="true">კინოში</button><button type="button" aria-pressed="false">მივდივართ</button><span>?</span></div><small>Идём завтра в кино?</small>
+<div class="card" id="card" aria-live="polite"><strong>в кино</strong><span>[кʼиноши]</span><p>კინო «кино» + -ში «в»</p></div></div>
+<p class="note">Ответишь не так — собеседник удивится по-человечески, и разговор пойдёт дальше.</p></div>
+<div class="phone f"><div class="crop"><img src="img/chat-ru.webp" alt="Диалог с Дато в уроке" width="640" height="1385" loading="lazy"></div></div>
+</div></section>
+<section class="band night" id="course"><div class="in"><h2>Пять уровней и одна история</h2><p class="sub">Макс приезжает в Тбилиси, учит язык, находит друзей и играет свадьбу в Кахетии. Его жизнь ведёт курс от «это» и «кто ты?» до новостей и споров.</p>
+<div class="lv"><div><p><b>A1</b><img src="img/khinkali.webp" alt="" width="76" height="58" loading="lazy"><i>Знакомство, семья, кафе, покупки, планы</i><em>120 уроков</em></p></div><div><p><b>A2</b><img src="img/qvevri.webp" alt="" width="76" height="58" loading="lazy"><i>Соседи, будни, банк, здоровье, гости</i><em>120 уроков</em></p></div><div><p><b>A2+</b><img src="img/funicular.webp" alt="" width="76" height="58" loading="lazy"><i>Путешествия, соцсети, кино и театр</i><em>72 уроков</em></p></div><div><p><b>B1</b><img src="img/svan-tower.webp" alt="" width="76" height="58" loading="lazy"><i>Работа, горы, счета и жалобы, кухня</i><em>144 уроков</em></p></div><div><p><b>B2</b><img src="img/tamada.webp" alt="" width="76" height="58" loading="lazy"><i>Новости, туризм, музыка, свадьба</i><em>144 уроков</em></p></div></div></div></section>
+<section class="band" id="practice"><div class="in"><h2>Есть где потренироваться и где посмотреть</h2>
+<div class="three shots"><div><div class="phone"><div class="crop"><img src="img/training-ru.webp" alt="Экран «Тренировка»" width="640" height="1385" loading="lazy"></div></div><h3>Тренировка</h3><p>Алфавит, слова на слух, числа, падежи и письмо пальцем. Трудные слова возвращаются сами.</p></div><div><div class="phone f"><div class="crop"><img src="img/verbs-ru.webp" alt="Конструктор глаголов" width="640" height="1385" loading="lazy"></div></div><h3>Конструктор глаголов</h3><p>Выбираешь глагол, время и лицо, а форма собирается по частям у тебя на глазах.</p></div><div><div class="phone n"><div class="crop"><img src="img/night-ru.webp" alt="Ночная тема" width="640" height="1385" loading="lazy"></div></div><h3>День и ночь</h3><p>Две темы: светлая для дня и тёмная, чтобы заниматься перед сном.</p></div></div></div></section>
+<section class="band gold"><div class="in"><h2>Без лишнего</h2><div class="three"><div><h3>Без интернета</h3><p>Уроки и озвучка внутри приложения.</p></div><div><h3>Без рекламы</h3><p>Ни баннеров, ни роликов между уроками.</p></div><div><h3>Без регистрации</h3><p>Прогресс хранится у тебя, а не у нас.</p></div></div></div></section>
+<section class="band" id="support"><div class="in two" style="align-items:start"><div><h2>Поддержка</h2><p class="sub">Что-то не работает или есть вопрос? Напиши нам и укажи модель телефона и экран, на котором это случилось.</p><a class="mail" href="mailto:korotchenkoevgeni@gmail.com">korotchenkoevgeni@gmail.com</a></div>
+<div><details><summary>Сколько это будет стоить?</summary><p>Начать можно бесплатно: открыты уровень A1, алфавит и часть справочника. Остальное на iPhone — по подписке, цена будет указана в App Store. В версии для Android сейчас открыто всё.</p></details><details><summary>На каком языке объяснения?</summary><p>На русском или на английском, язык меняется в настройках.</p></details><details><summary>Кто озвучивает фразы?</summary><p>Два синтезированных голоса, женский и мужской.</p></details></div></div></section>
+</main>
+<footer><div class="in"><p>Приложение выпускает Евгений Коротченко (Evgeni Korotchenko).</p><a href="privacy-ru.html">Политика конфиденциальности</a><a href="en.html">English</a></div></footer>
+<script>{const words=[["ხვალ","хвал","завтра",""],["კინოში","кʼиноши","в кино","კინო «кино» + -ში «в»"],["მივდივართ","мивдиварт","(мы) идём, едем",""]],card=document.getElementById('card'),keys=[...document.querySelectorAll('.line button')];keys.forEach((key,i)=>key.onclick=()=>{keys.forEach((k,n)=>k.setAttribute('aria-pressed',n===i));card.children[0].textContent=words[i][2];card.children[1].textContent='['+words[i][1]+']';card.children[2].textContent=words[i][3]})}</script>
 </body>
 </html>
